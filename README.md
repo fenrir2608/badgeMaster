@@ -73,3 +73,5 @@
 you can also fill up your contribution graph in 5 minutes, here's the [tutorial](https://youtu.be/LlkcvvGbs9I) !
 
 <br>
+
+//Nice way to earn badges
